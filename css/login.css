@@ -1,0 +1,66 @@
+
+.caixa-login{
+    background: var(--cor-cuaternaria);  
+    width: 280px;/* Largura da caixa de login como 280px */
+    height: auto;/* Altura da caixa de login automatica*/
+    border: 2px solid var(--cor-terciaria);/* Borda de 2px de espessura e usa uma cor definida na variável CSS (--cor-terciaria) */
+    margin: auto;  /* Centraliza a caixa horizontalmente */
+    margin-top: 80px; /* Define uma margem superior da borda para fora */
+    padding: 20px; /* Define uma margem da borda para dentro */
+}
+
+.titulo-login {
+    text-align: center; /*texto alinhado ao centro*/
+    color: var(--cor-primaria);/*cor da fonte atraves da variavel cor-primaria*/
+    font-size: 28px; /*tamanho da fonte*/
+    font-weight: 600; /* define a cor da fonte se é mais clara ou escura*/
+    margin-bottom: 15px; /*espaço para o que esta abaixo do login*/
+}
+
+.grupo {/*separa os grupos email, senha*/
+    margin-top: 15px;
+}
+
+label {/*Controla o tamanho da fonte de todas as label*/
+    font-size: 14px;
+}
+
+input, #btn-entrar {/*Configura o botao entrar*/
+    width: 100%;/*100% tamanho da tela*/
+    padding: 8px;/* Define uma margem da borda para dentro */
+    border: 2px solid var(--cor-terciaria);/*Define uma borda de 2 pixels de largura*/
+    border-radius: 3px;/*Aplica um arredondamento de 3 pixels aos cantos do elemento*/
+}
+
+.esqueci-minha-senha{/*configura esqueci a senha*/
+    text-align: right;/*alinha o texto a direita*/
+    font-style: italic;/*estilo da fonte italico*/
+    margin-top: 3px;
+}
+
+.esqueci-minha-senha a {/*configura o link esqueci minha senha deviao a letra a */
+    text-decoration: none;/*retira o sublinhado embaixo do link*/
+    color: var(--cor-primaria);
+    font-size: 14px;/*tamanho da fonte*/
+    font-weight: 600;/* define a cor da fonte se é mais clara ou escura*/
+}
+
+*#btn-entrar {/*configura o bota entrar*/
+    margin-top: 10px;
+    background-color: var(--cor-primaria);/*cor de fundo do botão*/
+    border: none;
+    color: #fff;
+    font-weight: 600;
+}
+
+#btn-entrar:hover {
+    background-color: var(--cor-secundaria);/*cor de fundo*/
+    cursor: pointer;/*passa o mouse em cima do botão ele muda a cor*/
+}
+
+#loading {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+}
